@@ -1,0 +1,2 @@
+BabelDOC==0.6.3
+PyMuPDF>=1.26,<2

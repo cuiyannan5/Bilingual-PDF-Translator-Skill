@@ -1,0 +1,4 @@
+interface:
+  display_name: "Bilingual PDF Translator"
+  short_description: "Create English-Chinese side-by-side PDFs"
+  default_prompt: "Use $bilingual-pdf-translator to translate this English PDF into a page-aligned English-Chinese PDF."
